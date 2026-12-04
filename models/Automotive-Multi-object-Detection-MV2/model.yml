@@ -1,0 +1,10 @@
+description: Automotive Multi-Object Detection, MV2 (8-classes).
+task: Detection
+input size: 352*192
+channels: 3
+framework: Keras
+quantization: LSQ
+parameters: 568135
+download: https://github.com/sensAI-Solution/sensAIModelZoo-Private/blob/main/models/Automotive-Multi-object-Detection-MV2/weights/amod-mv2-cpnx-1.0.0.h5
+checksum: 538a05e5c6e8213c74b3a82e0d469712a43a5220f4c14498e39a1c7d21f4a768
+version: 1.0.0
