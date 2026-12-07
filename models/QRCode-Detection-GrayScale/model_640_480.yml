@@ -1,0 +1,10 @@
+description: QR Code Detection Network - Grayscaled, 640x480
+task: Detection
+input size: 640*480
+channels: 1
+framework: Keras
+quantization: LSQ
+parameters: 126,668
+download: https://github.com/sensAI-Solution/sensAIModelZoo-Private/tree/main/models/QRCode-Detection/weights/qr-det-640-480.h5
+checksum: aaceabd0720275029344feec841dee636baea71cd248cada8f1de3fc195e967d
+version: 640-480
